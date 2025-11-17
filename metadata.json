@@ -1,0 +1,7 @@
+{
+  "name": "NOCONTROLE.AI",
+  "description": "A financial control application that allows you to record expenses and earnings using voice or text. It uses AI to automatically categorize your transactions and provides financial advice.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
